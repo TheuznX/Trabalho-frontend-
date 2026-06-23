@@ -1,0 +1,144 @@
+.sobre-section {
+  max-width: 1280px;
+  margin: 120px auto 40px;
+  padding: 0 24px;
+}
+
+.sobre-hero {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.sobre-hero h1 {
+  font-size: 3rem;
+  color: var(--text);
+  margin-bottom: 16px;
+}
+
+.status-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: rgba(16, 185, 129, 0.1);
+  color: var(--brand);
+  padding: 6px 16px;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  border: 1px solid rgba(16, 185, 129, 0.2);
+}
+
+.dot {
+  width: 8px;
+  height: 8px;
+  background: var(--brand);
+  border-radius: 50%;
+  box-shadow: 0 0 8px var(--brand);
+}
+
+.sobre-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+}
+
+.sobre-card {
+  background: var(--surface);
+  padding: 32px;
+  border-radius: 24px;
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow);
+}
+
+.sobre-card.wide {
+  grid-column: span 2;
+}
+
+.sobre-card h2 {
+  font-size: 1.5rem;
+  margin-bottom: 24px;
+  color: var(--text);
+}
+
+/* Feature List Styles */
+.features-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+}
+
+.feature-item {
+  display: flex;
+  gap: 16px;
+  padding: 16px;
+  background: var(--bg);
+  border-radius: 16px;
+  border: 1px solid var(--border);
+}
+
+.feature-item .icon {
+  font-size: 1.5rem;
+  margin-top: 4px;
+}
+
+.feature-item h3 {
+  font-size: 1.1rem;
+  margin-bottom: 4px;
+  color: var(--text);
+}
+
+.feature-item p {
+  font-size: 0.9rem;
+  color: var(--text-muted);
+}
+
+/* Tech List */
+.tech-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.tech-list li {
+  padding: 12px;
+  background: var(--bg);
+  border-radius: 8px;
+  font-size: 0.95rem;
+  color: var(--text-muted);
+  border: 1px solid var(--border);
+}
+
+/* Dev Profile */
+.dev-perfis {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.dev-perfil {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  background: var(--bg);
+  padding: 16px;
+  border-radius: 16px;
+  border: 1px solid var(--border);
+}
+
+.dev-avatar {
+  width: 50px;
+  height: 50px;
+  background: var(--brand-light);
+  color: var(--brand);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 800;
+  border-radius: 12px;
+}
+
+@media (max-width: 900px) {
+  .sobre-grid { grid-template-columns: 1fr; }
+  .sobre-card.wide { grid-column: span 1; }
+  .features-container { grid-template-columns: 1fr; }
+}
